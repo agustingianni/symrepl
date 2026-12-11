@@ -77,7 +77,7 @@ def repl_loop(filename):
     while 1:
         query = str(prompt(
             u'symrepl> ',
-            history=FileHistory('history.txt'),
+            #history=FileHistory('history.txt'),
             auto_suggest=AutoSuggestFromHistory(),
             lexer=Lexer,
         ))
